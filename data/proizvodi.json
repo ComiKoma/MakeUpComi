@@ -1,0 +1,233 @@
+[
+    {
+        "id":"1",
+        "slika":"img/proizvodi/lice/abhK.jpg",
+        "naziv":"Konture ABH",
+        "kategorija": "3",
+        "brend":"ABH",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":1790
+        }
+    },
+    {
+        "id":"2",
+        "slika":"img/proizvodi/cetke/konturisanjeCala.jpeg",
+        "naziv":"Četka za konturisanje",
+        "kategorija": "4",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":790
+        }
+    },
+    {
+        "id":"3",
+        "slika":"img/proizvodi/cetke/konturisanjeCala1.jpeg",
+        "naziv":"Četka za rumenilo i bronzer",
+        "kategorija": "4",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":690
+        }
+    },
+    {
+        "id":"4",
+        "slika":"img/proizvodi/lice/btw.jpg",
+        "naziv":"Puder Born This Way",
+        "kategorija": "3",
+        "brend":"Too faced",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":3590
+        }
+    },
+    {
+        "id":"5",
+        "slika":"img/proizvodi/cetke/sencenjeCala1.jpeg",
+        "naziv":"Četka za nanošenje senke",
+        "kategorija": "4",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":680
+        }
+    },
+    {
+        "id":"6",
+        "slika":"img/proizvodi/oci/1.jpg",
+        "naziv":"Paleta Brihts",
+        "kategorija": "1",
+        "brend":"Make up revolution",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":1380
+        }
+    },
+    {
+        "id":"7",
+        "slika":"img/proizvodi/cetke/sencenjeCala.jpeg",
+        "naziv":"Četka za sencenje",
+        "kategorija": "4",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":790
+        }
+    },
+    {
+        "id":"8",
+        "slika":"img/proizvodi/oci/3.jpg",
+        "naziv":"Paleta Mischief Brights",
+        "kategorija": "1",
+        "brend":"Make up revolution",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":1680
+        }
+    },
+    {
+        "id":"9",
+        "slika":"img/proizvodi/cetke/konturisanjeBlush.jpeg",
+        "naziv":"Četka za konturisanje",
+        "kategorija": "4",
+        "brend":"Blush",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":790
+        }
+    },
+    {
+        "id":"10",
+        "slika":"img/proizvodi/cetke/puderirumeniloBlush.jpeg",
+        "naziv":"Četka za puder i rumenilo",
+        "kategorija": "4",
+        "brend":"Blush",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":790
+        }
+    },
+    {
+        "id":"11",
+        "slika":"img/proizvodi/oci/bts.jpg",
+        "naziv":"Maskara BTS",
+        "kategorija": "1",
+        "brend":"Too faced",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":2280
+        }
+    },
+    {
+        "id":"12",
+        "slika":"img/proizvodi/oci/bts1.jpeg",
+        "naziv":"Maskara BTS green",
+        "kategorija": "1",
+        "brend":"Too faced",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":2280
+        }
+    },
+    {
+        "id":"13",
+        "slika":"img/proizvodi/usne/gr3.jpg",
+        "naziv":"Golden rose 12",
+        "kategorija": "2",
+        "brend":"Golden rose",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":680
+        }
+    },
+    {
+        "id":"14",
+        "slika":"img/proizvodi/usne/08.jpg",
+        "naziv":"Golden rose 8",
+        "kategorija": "2",
+        "brend":"Golden rose",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":680
+        }
+    },
+    {
+        "id":"15",
+        "slika":"img/proizvodi/lice/ud.jpeg",
+        "naziv":"All nighter puder",
+        "kategorija": "3",
+        "brend":"Urban decay",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":4590
+        }
+    },
+    {
+        "id":"16",
+        "slika":"img/proizvodi/usne/23.jpg",
+        "naziv":"Golden rose 8",
+        "kategorija": "2",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":680
+        }
+    },
+    {
+        "id":"17",
+        "slika":"img/proizvodi/cetke/finoKonturisanjeCala.jpeg",
+        "naziv":"Četka za oštre konture",
+        "kategorija": "4",
+        "brend":"Cala",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":590
+        }
+    },
+    {
+        "id":"18",
+        "slika":"img/proizvodi/lice/ud1.jpg",
+        "naziv":"All nighter korektor",
+        "kategorija": "3",
+        "brend":"Urban decay",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":3590
+        }
+    },
+    {
+        "id":"19",
+        "slika":"img/proizvodi/oci/nude.jpg",
+        "naziv":"Nude paleta",
+        "kategorija": "1",
+        "brend":"Huda beauty",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":8590
+        }
+    },
+    {
+        "id":"20",
+        "slika":"img/proizvodi/oci/dd.jpg",
+        "naziv":"Desert dusk paleta",
+        "kategorija": "1",
+        "brend":"Huda beauty",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":8590
+        }
+    },
+    {
+        "id":"21",
+        "slika":"img/proizvodi/lice/fauxfilter.jpg",
+        "naziv":"Faux filter puder",
+        "kategorija": "3",
+        "brend":"Huda beauty",
+        "cena":{
+            "maloprodajna":true,
+            "iznos":3590
+        }
+    }
+]

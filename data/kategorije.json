@@ -1,0 +1,19 @@
+[
+    {
+        "id":1,
+        "nazivKat":"Oči"
+    },
+    {
+        "id":2,
+        "nazivKat":"Usne"
+    },
+    {
+        "id":3,
+        "nazivKat":"Lice"
+
+    },
+    {
+        "id":4,
+        "nazivKat":"Četkice"
+    }
+]
