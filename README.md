@@ -1,2 +1,4 @@
 # MakeUpComi
-WEB STORE
+Web shop for make up goods
+
+[See the documentation](/dokumentacija.pdf)
